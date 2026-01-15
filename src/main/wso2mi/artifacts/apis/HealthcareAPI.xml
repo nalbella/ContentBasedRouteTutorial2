@@ -63,6 +63,9 @@
                     </log>
                 </default>
             </switch>
+            <log category="INFO" logMessageID="false" logFullPayload="false">
+                <message>&quot;The request has been successfull&quot;</message>
+            </log>
             <respond/>
         </inSequence>
         <faultSequence>
